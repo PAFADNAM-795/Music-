@@ -1,0 +1,8 @@
+Atlas Sonore - version dossier
+
+Ouvrez index.html par double-clic (gardez tous les fichiers et dossiers ensemble).
+Langues : francais, anglais, arabe, espagnol, amazigh (tifinagh), japonais, chinois, coreen.
+Changez de langue avec le bouton en haut a gauche ou dans l'ecran de creation du personnage.
+Les sons d'une region ne sont charges que lorsque vous la selectionnez, avec ses deux voisines.
+Les photos des instruments et les polices des alphabets non latins viennent d'Internet :
+elles s'affichent si l'ordinateur est connecte.
